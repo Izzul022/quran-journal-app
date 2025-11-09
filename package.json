@@ -1,0 +1,15 @@
+{
+  "name": "quran-journal",
+  "version": "1.0.0",
+  "description": "Quran Journal - Electron app for browsing surah and personal notes",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-packager . QuranJournal --platform=win32 --arch=x64 --out=dist --overwrite"
+  },
+  "devDependencies": {
+    "electron": "^26.0.0",
+    "electron-packager": "^17.1.1"
+  },
+  "dependencies": {}
+}

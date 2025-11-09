@@ -1,0 +1,45 @@
+<!-- surah-detail.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Surah Detail - Quran Journal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="sidebar-header">📖 Quran Journal</div>
+    <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="surah-list.html" class="active">📜 Surah List</a>
+      <a href="journal.html">📝 My Journal</a>
+    </nav>
+    <div class="sidebar-footer">&copy; 2025 Quran Journal</div>
+  </div>
+
+  <div class="main-content">
+    <div class="container">
+      <div class="page-header">
+        <button class="btn-back" onclick="goBack()">← Back</button>
+        <h1 id="surahTitle">Loading Surah...</h1>
+      </div>
+      <p id="surahInfo"></p>
+
+      <div class="journal-form">
+        <h2>My Reflection</h2>
+        <input id="ayahsCompleted" type="number" min="0" placeholder="Ayahs completed">
+        <textarea id="note" rows="5" placeholder="Write your personal note..."></textarea>
+
+        <div class="form-actions">
+          <button class="btn" onclick="saveNote()">Save</button>
+          <button id="deleteBtn" class="btn danger" onclick="deleteNote()" style="display: none;">Delete</button>
+        </div>
+        <div id="feedback" class="status-message"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/surah-detail.js"></script>
+</body>
+</html>
